@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Garrett Keeler</title>
+  <meta name="description" content="Garrett Keeler — junior sysadmin and DevOps in San Ramon, California. This site runs on a Raspberry Pi.">
+  <meta name="theme-color" content="#e7e0d4">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">Portfolio</p>
+      <h1 id="name">Garrett Keeler</h1>
+      <p class="role" id="role">Moving from federal armed security into system administration.</p>
+      <p class="where" id="where">San Ramon, California · Bay Area</p>
+      <p class="looking" id="looking">Looking for junior sysadmin, DevOps, and developer roles in the Bay Area.</p>
+      <ul class="links" id="links">
+        <li><a href="https://github.com/garrett-keeler">GitHub</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <main id="content">
+      <section aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
+        <p id="bio">Loading…</p>
+      </section>
+
+      <section aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills</h2>
+        <div id="skills"></div>
+      </section>
+
+      <section aria-labelledby="certs-heading">
+        <h2 id="certs-heading">Certifications</h2>
+        <ul class="certs" id="certs"></ul>
+      </section>
+
+      <section aria-labelledby="edu-heading">
+        <h2 id="edu-heading">Education</h2>
+        <div id="education"></div>
+      </section>
+
+      <section aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <div id="projects"></div>
+      </section>
+    </main>
+
+    <aside class="panel" id="panel" data-mode="loading" aria-labelledby="pi-title">
+      <p class="eyebrow light">Hardware</p>
+      <h2 id="pi-title">This site runs on a Raspberry Pi in my closet</h2>
+      <p class="chip" id="mode-chip" data-mode="loading">Loading</p>
+      <p class="mode-note" id="mode-note" aria-live="polite"></p>
+
+      <dl class="stats">
+        <div>
+          <dt>CPU temperature</dt>
+          <dd id="stat-temp">—</dd>
+        </div>
+        <div>
+          <dt>Uptime</dt>
+          <dd id="stat-uptime">—</dd>
+        </div>
+        <div>
+          <dt>Load <span class="hint" id="load-hint">1 / 5 / 15 min</span></dt>
+          <dd id="stat-load">—</dd>
+        </div>
+        <div>
+          <dt>CPU use</dt>
+          <dd id="stat-cpu">—</dd>
+        </div>
+        <div>
+          <dt>Memory</dt>
+          <dd id="stat-mem">—</dd>
+        </div>
+      </dl>
+
+      <h3 class="panel-sub">Pi-hole</h3>
+      <p class="mode-note" id="pihole-note" aria-live="polite"></p>
+      <dl class="stats">
+        <div>
+          <dt>Queries today</dt>
+          <dd id="stat-queries">—</dd>
+        </div>
+        <div>
+          <dt>Ads blocked today</dt>
+          <dd id="stat-blocked">—</dd>
+        </div>
+      </dl>
+
+      <p class="panel-foot" id="panel-foot"></p>
+    </aside>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <p id="footer-name">Garrett Keeler · San Ramon, California</p>
+      <p>The words on this page come from <code>content/site.json</code>. The panel reads <code>/api/metrics</code>. Pi-hole totals only — not which sites were queried.</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="wrap">
+      <p>This page uses a small script to load <code>content/site.json</code> and the live panel. GitHub: <a href="https://github.com/garrett-keeler">github.com/garrett-keeler</a></p>
+    </div>
+  </noscript>
+
+  <script src="/app.js"></script>
+</body>
+</html>
