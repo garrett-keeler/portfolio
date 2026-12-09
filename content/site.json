@@ -1,0 +1,71 @@
+{
+  "_comment": "Edit this file to change the words on the site, then refresh the browser. You do not need to rebuild the container. Lines that start with TODO are placeholders for you to rewrite. Do not add a phone number, email, home address, employer name, or clearance.",
+  "name": "Garrett Keeler",
+  "role": "Moving from federal armed security into system administration.",
+  "location": "San Ramon, California",
+  "region": "Bay Area",
+  "availability": "Looking for junior sysadmin, DevOps, and developer roles in the Bay Area.",
+  "bio": "TODO: Write 3 or 4 sentences in your own words. You can say that you worked in federal armed security and that you are moving into system administration. Do not name an employer, mention a clearance, or add a phone number, email, or home address.",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/garrett-keeler"
+    }
+  ],
+  "skills": {
+    "using": [
+      "Linux basics",
+      "Networking basics",
+      "Technical support",
+      "Technical writing"
+    ],
+    "learning": [
+      "Docker",
+      "Git and GitHub Actions",
+      "DNS and Pi-hole",
+      "Cloudflare Tunnel",
+      "AWS"
+    ]
+  },
+  "certifications": [
+    {
+      "name": "Google IT Support Professional Certificate",
+      "issuer": "Google",
+      "status": "Earned"
+    },
+    {
+      "name": "AWS Certified Cloud Practitioner (CLF-C02)",
+      "issuer": "Amazon Web Services",
+      "status": "Studying"
+    },
+    {
+      "name": "LPI Linux Essentials",
+      "issuer": "Linux Professional Institute",
+      "status": "Studying"
+    }
+  ],
+  "education": {
+    "school": "Western Governors University",
+    "program": "TODO: Add your degree program here if you want it on the page.",
+    "since": "August 2026",
+    "completed": [
+      "Network and Security Foundations",
+      "Technical Communication"
+    ],
+    "studying": [
+      "Linux Foundations"
+    ]
+  },
+  "projects": [
+    {
+      "name": "This website",
+      "url": "https://github.com/garrett-keeler/portfolio",
+      "description": "TODO: Describe this project in your own words. It is a one-page portfolio. Nginx serves the page. A small Python program reads the Raspberry Pi's sensors and Pi-hole's totals. GitHub Actions publishes the image, and the Pi pulls it. A Cloudflare Tunnel makes it reachable without opening a port on your router."
+    },
+    {
+      "name": "TODO: your next project",
+      "url": "",
+      "description": "TODO: Add another project when you have one. Copy the block above and replace this placeholder."
+    }
+  ]
+}
