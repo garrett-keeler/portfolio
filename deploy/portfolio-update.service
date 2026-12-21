@@ -1,0 +1,9 @@
+[Unit]
+Description=Pull a new portfolio image and restart it
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/pi/portfolio
+ExecStart=/home/pi/portfolio/deploy/update.sh

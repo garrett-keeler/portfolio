@@ -1,0 +1,13 @@
+[Unit]
+Description=Temporary public URL for the portfolio (trycloudflare)
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/cloudflared tunnel --no-autoupdate --url http://127.0.0.1:8088
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=multi-user.target
